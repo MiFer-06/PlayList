@@ -1,5 +1,3 @@
-# festival_playlist.py
-
 # Listas para guardar las canciones
 nombres = []
 artistas = []
@@ -7,14 +5,14 @@ duraciones = []
 popularidades = []
 
 while True:
-    print("\n--- Menu del Festival Playlist ---")
+    print("\n Menu del Festival Playlist ")
     print("1. Agregar canciones")
     print("2. Ver reportes")
     print("3. Buscar canciones")
     print("4. Playlist recomendada")
     print("5. Salir")
     
-    opcion = input("Elige una opcion (1-5): ")
+    opcion = input("Elige una opción): ")
     
     if opcion == "1":
         num_canciones = int(input("Cuantas canciones deseas agregar? "))
@@ -24,12 +22,11 @@ while True:
             artista = input("Artista: ")
             duracion = float(input("Duración en minutos: "))
             popularidad = int(input("Popularidad (1-100): "))
-            
             nombres.append(nombre)
             artistas.append(artista)
             duraciones.append(duracion)
             popularidades.append(popularidad)
-        print("Canciones agregadas!")
+        print("Canciones agregadas :) ")
     
     elif opcion == "2":
         if not nombres:
@@ -85,8 +82,8 @@ while True:
                     print(f"- {nombres[i]} de {artistas[i]} - {duraciones[i]} min - Pop: {popularidades[i]}")
     
     elif opcion == "5":
-        print("Adios!")
+        print("Adios")
         break
-    
     else:
         print("Opcion invalida.")
+
